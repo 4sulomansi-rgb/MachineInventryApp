@@ -1,0 +1,27 @@
+﻿<h2>Medicine Inventory</h2>
+
+<input id="name" placeholder="Medicine Name" />
+<input id="notes" placeholder="Notes" />
+<input id="expiry" type="date" />
+<input id="quantity" type="number" />
+<input id="price" type="number" step="0.01" />
+<input id="brand" placeholder="Brand" />
+<button onclick="addMedicine()">Add</button>
+
+<hr/>
+
+<table border="1" width="100%">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Expiry</th>
+            <th>Qty</th>
+            <th>Price</th>
+            <th>Brand</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="medicineTable"></tbody>
+</table>
+
+<script src="~/js/site.js"></script>
